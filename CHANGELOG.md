@@ -1,5 +1,14 @@
 # OpenKey Change Log
 
+##### Version 2.0.4: (02/12/2026)
+- Thêm nút **Nạp Từ Mac** trong hộp thoại Thiết lập gõ tắt để nạp dữ liệu Text Replacements từ macOS.
+- Thêm checkbox **Merge and Clean** (mặc định bật): loại bỏ từ gõ tắt trùng hoàn toàn và tự động thêm số (`2`, `3`, `4`...) khi trùng từ gõ tắt nhưng khác nội dung, áp dụng đồng bộ cho cả **Nạp từ file...** và **Nạp Từ Mac**.
+- Tự động thêm `_01`, `_02`, ... vào tên file mặc định `OpenKeyMacro` khi xuất ra file nếu đã có file tồn tại.
+- Mở rộng chiều rộng hộp thoại Thiết lập gõ tắt, ô nhập liệu và cột **Nội dung đầy đủ**; sắp xếp dãy nút và checkbox gọn trên 1 hàng duy nhất.
+- Bổ sung tooltip cho các nút, checkbox và từng dòng dữ liệu trong bảng gõ tắt.
+- Vô hiệu hóa kết nối Internet kiểm tra cập nhật tự động (hoạt động hoàn toàn offline).
+- Thêm GitHub Actions workflow tự động build bản macOS.
+
 ##### OpenKey for Linux: (in development)
 
 ##### Version 1.2 RC5: (26/08/2019)
