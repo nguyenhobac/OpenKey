@@ -1,7 +1,9 @@
 
-# [OpenKey](http://open-key.org)
-### [Download bản mới nhất](https://github.com/tuyenvm/OpenKey/releases)
-[![GitHub release](https://img.shields.io/github/v/release/tuyenvm/OpenKey.svg)](https://github.com/tuyenvm/OpenKey/releases/latest)
+# [OpenKey](https://github.com/nguyenhobac/OpenKey) (v2.0.4)
+### [Download bản mới nhất](https://github.com/nguyenhobac/OpenKey/releases)
+[![GitHub release](https://img.shields.io/github/v/release/nguyenhobac/OpenKey.svg)](https://github.com/nguyenhobac/OpenKey/releases/latest)
+
+> Fork & phát triển tiếp từ [tuyenvm/OpenKey](https://github.com/tuyenvm/OpenKey) (repo cá nhân đổi tên từ `nguyenhobac/Vikey` sang `nguyenhobac/OpenKey`).
 
 ### Open source Vietnamese Input App for macOS - Bộ gõ tiếng Việt nguồn mở cho macOS.
 Bộ gõ tiếng Việt mới cho macOS, sử dụng kỹ thuật `Backspace`. Loại bỏ lỗi gạch chân khó chịu ở bộ gõ mặc định. Hoàn toàn miễn phí và là nguồn mở, luôn cập nhật và phát triển.
@@ -14,7 +16,7 @@ Bộ gõ tiếng Việt mới cho macOS, sử dụng kỹ thuật `Backspace`. L
 ![Giao diện](https://raw.githubusercontent.com/tuyenvm/tuyenvm.github.io/master/images/openkey-main-control-2.png "Main UI")
 ![Giao diện](https://raw.githubusercontent.com/tuyenvm/tuyenvm.github.io/master/images/openkey-main-control-3.png "Main UI")
 ![Menu](https://raw.githubusercontent.com/tuyenvm/tuyenvm.github.io/master/images/openkey-small-control.png "Menu bar")
-![Gõ tắt](https://raw.githubusercontent.com/tuyenvm/tuyenvm.github.io/master/images/openkey-macro.png "Macro")
+![Gõ tắt](images/openkey-macro.png "Macro")
 ![Chuyển mã](https://raw.githubusercontent.com/tuyenvm/tuyenvm.github.io/master/images/openkey-convert-tool.png "ConvertTool")
 
 ## Hỗ trợ kiểu gõ
@@ -54,6 +56,11 @@ Bộ gõ tiếng Việt mới cho macOS, sử dụng kỹ thuật `Backspace`. L
 - **Cập nhật tự động:** (Bản 1.3 về sau) tính năng hỗ trợ cập nhật phiên bản OpenKey mới nhất mỗi khi mở OpenKey hoặc tự check trong phần mục Giới thiệu.
 - **Công cụ chuyển mã:** (Bản 1.4 về sau) hỗ trợ chuyển mã qua lại văn bản, thích hợp cho việc chuyển đổi văn bản cũ viết bằng VNI, TCVN3 qua Unicode,... Hỗ trợ cấu hình phím tắt chuyển mã nhanh, bảng cấu hình tùy chọn chuyển mã.
 - **Tự ghi nhớ bảng mã theo ứng dụng:** (Bản 2.0.1 về sau) Phù hợp cho các bạn dùng Photoshop, CAD,... với các bảng mã VNI, TCVN3. OpenKey tự ghi nhớ ứng dụng nào dùng bảng mã nào để lần sau sử dụng Photoshop, CAD,... OpenKey có thể tự chuyển sang bảng mã đó.
+- **Nạp Từ Mac (v2.0.4):** Nạp trực tiếp dữ liệu gõ tắt (Text Replacements) từ cài đặt macOS vào OpenKey.
+- **Merge and Clean (v2.0.4):** (Mặc định bật) Loại bỏ từ gõ tắt trùng hoàn toàn và tự động đánh số (`2`, `3`, `4`...) nếu trùng từ gõ tắt nhưng khác nội dung, áp dụng đồng bộ cho cả **Nạp từ file...** và **Nạp Từ Mac**.
+- **Tự động đánh số file xuất (v2.0.4):** Tự động thêm `_01`, `_02`, ... vào tên file mặc định `OpenKeyMacro` nếu đã có file tồn tại.
+- **Cải tiến giao diện Thiết lập gõ tắt (v2.0.4):** Mở rộng hộp thoại, ô nhập liệu và cột nội dung đầy đủ; sắp xếp 1 hàng nút/checkbox gọn gàng; bổ sung tooltip cho các nút, checkbox và từng dòng dữ liệu.
+- **Hoạt động hoàn toàn Offline (v2.0.4):** Vô hiệu hóa kết nối Internet kiểm tra cập nhật tự động.
 - ...
 
 
